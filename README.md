@@ -1,140 +1,114 @@
+<!--
+  Ki Das · GitHub Profile
+  Futuristic developer portfolio — README profile repository
+-->
+
 <div align="center">
 
-# 👋 Salut, moi c'est **Ki Das**
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:050816,45:111827,100:00D9FF&text=KI%20DAS&fontColor=FFFFFF&fontSize=68&fontAlignY=38&desc=DEVELOPER%20%E2%80%A2%20DIGITAL%20CREATOR%20%E2%80%A2%20AI%20EXPLORER&descAlignY=60&descSize=14&animation=fadeIn" width="100%" alt="Ki Das — Developer and Digital Creator" />
 
-### 🇳🇪 Vibe Coder • Créateur • Passionné de technologie
+<p>
+  <a href="https://kidas-portfolio.web.app"><img src="https://img.shields.io/badge/PORTFOLIO-Visit-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=07111F" alt="Portfolio" /></a>
+  <a href="https://github.com/kidasniger?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-Explore-111827?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Projects" /></a>
+  <a href="https://kidas-portfolio.web.app/contact.html"><img src="https://img.shields.io/badge/CONTACT-Let's%20connect-7C3AED?style=for-the-badge&logo=minutemailer&logoColor=FFFFFF" alt="Contact" /></a>
+</p>
 
-<img src="https://avatars.githubusercontent.com/u/321551555?v=4" width="160" alt="Ki Das" />
+**I turn ideas into digital products.**  
+Building across Android, web, desktop, automation, and AI-assisted development.
 
-<br/>
-
-**Bienvenue sur mon profil GitHub !** 🚀
-
-Je transforme mes idées en projets concrets avec une approche de **Vibe Coding** : créer, tester, améliorer et donner vie aux idées rapidement.
-
-🌐 **Portfolio :** [kidas-portfolio.web.app](https://kidas-portfolio.web.app) · 📬 [Me contacter](https://kidas-portfolio.web.app/contact.html)
-
-[
-
-![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)
-
-](https://www.facebook.com/share/1DtXW8VcNW/)
-[
-
-![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)
-
-](https://www.tiktok.com/@humbleman2.0)
+[Portfolio](https://kidas-portfolio.web.app) · [GitHub repositories](https://github.com/kidasniger?tab=repositories) · [Contact](https://kidas-portfolio.web.app/contact.html)
 
 </div>
 
 ---
 
-## 🧑‍💻 À propos de moi
-
-- 🇳🇪 Niger
-- 💻 Vibe Coding & création de projets numériques
-- 📱 Applications Android
-- 🪟 Applications Windows
-- 🌐 Développement Web
-- 🎮 Développement de jeux vidéo
-- ⚙️ GitHub & GitHub Actions / CI-CD
-- 🤖 IA & nouvelles technologies
-
----
-
-## 🛠️ Ma stack
-
-
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-
-
-
-
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-
-
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-
-
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-
-
-
-
-![React](https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=61DAFB)
-
-
-
-
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
-
-
-
-
-![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-
-
-
-
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-
-
-
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-
-
-
-
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-
-
-
-
-![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
-
-
-
----
-
-## 🌐 Mon portfolio
-
-<p align="center">
-  <a href="https://kidas-portfolio.web.app">
-    <img src="https://img.shields.io/badge/Visiter%20mon%20portfolio-kidas--portfolio.web.app-181717?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio de Ki Das" />
-  </a>
-</p>
-
----
-
-## 📊 Statistiques GitHub
-
-
-
-![Stats GitHub](https://github-readme-stats.vercel.app/api?username=kidasniger&show_icons=true&theme=dark&hide_border=true)
-
-
-
-
-![Streak](https://github-readme-streak-stats.herokuapp.com/?user=kidasniger&theme=dark&hide_border=true)
-
-
-
-## 💬 Une petite phrase
-
-> **« Les idées prennent vie quand on commence à les construire. »** 🚀
-
----
+## `01 / ABOUT`
+
+I'm **Ki Das**, a developer and digital creator from **Niger**. I enjoy turning concepts into useful software, learning by building, and improving products through iteration.
+
+- **Product development:** from early idea to implementation and release.
+- **Platforms:** Android, web, and desktop experiences.
+- **Engineering interests:** developer tools, CI/CD, automation, and AI-powered workflows.
+- **Working mindset:** build, test, learn, refine, ship.
+
+> `MISSION:` Build practical technology, keep learning, and make ambitious ideas real.
+
+## `02 / FEATURED PROJECTS`
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎛️ RENDRAX</h3>
+      A tool for turning HTML animations into MP4 videos using browser rendering and FFmpeg.
+      <br/><br/>
+      <a href="https://github.com/kidasniger/RENDRAX">Explore repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📋 ClipFloat</h3>
+      An Android utility concept focused on quick text copying and convenient clipboard access.
+      <br/><br/>
+      <a href="https://github.com/kidasniger/clipfloat">Explore repository →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎧 MusicPro</h3>
+      An Android music player with offline playback, playlists, synchronized lyrics, karaoke mode, and an equalizer.
+      <br/><br/>
+      <a href="https://github.com/kidasniger/MusicPro">Explore repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌐 The Hub</h3>
+      An Android social platform with posts, profiles, messaging, notifications, and shareable web previews.
+      <br/><br/>
+      <a href="https://github.com/kidasniger/The-Hub">Explore repository →</a>
+    </td>
+  </tr>
+</table>
+
+More work: [browse all repositories](https://github.com/kidasniger?tab=repositories).
+
+## `03 / TECHNOLOGY STACK`
 
 <div align="center">
 
-### 🇳🇪 Ki Das
+### Web & UI
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vue" alt="HTML, CSS, JavaScript, TypeScript, React and Vue" />
 
-**Vibe Code • Create • Build • Repeat** 💻🔥
+### Backend, data & tooling
+<img src="https://skillicons.dev/icons?i=nodejs,python,php,firebase,git,github,linux" alt="Node.js, Python, PHP, Firebase, Git, GitHub and Linux" />
+
+### Android
+<img src="https://skillicons.dev/icons?i=kotlin,androidstudio" alt="Kotlin and Android Studio" />
+
+</div>
+
+I choose tools based on the product's needs, with a focus on maintainability, usability, and reliable delivery.
+
+## `04 / GITHUB ACTIVITY`
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kidasniger&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub statistics for Ki Das" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=kidasniger&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
+  <br/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kidasniger&layout=compact&hide_border=true&theme=transparent" alt="Most used programming languages" />
+</div>
+
+## `05 / CONNECT`
+
+<div align="center">
+
+<a href="https://kidas-portfolio.web.app"><img src="https://img.shields.io/badge/Website-kidas--portfolio.web.app-00D9FF?style=flat-square&logo=googlechrome&logoColor=07111F" alt="Website" /></a>
+<a href="https://www.facebook.com/share/1DtXW8VcNW/"><img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" /></a>
+<a href="https://www.tiktok.com/@humbleman2.0"><img src="https://img.shields.io/badge/TikTok-Follow-111111?style=flat-square&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+
+**Have an idea, collaboration, or interesting problem?**  
+[Get in touch through my portfolio](https://kidas-portfolio.web.app/contact.html).
+
+<br/>
+
+<sub>BUILD · EXPERIMENT · ITERATE · SHIP</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:00D9FF,100:050816" width="100%" alt="" />
 
 </div>
