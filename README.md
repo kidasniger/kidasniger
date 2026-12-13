@@ -1,16 +1,17 @@
 <!--
   Ki Das · GitHub Profile
-  Futuristic developer portfolio — README profile repository
+  Developer portfolio — README profile repository
+  Palette: beige F6ECDD · ink 15121C · amber E2962F · rust B84F32
 -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:050816,45:111827,100:00D9FF&text=KI%20DAS&fontColor=FFFFFF&fontSize=68&fontAlignY=38&desc=DEVELOPER%20%E2%80%A2%20DIGITAL%20CREATOR%20%E2%80%A2%20AI%20EXPLORER&descAlignY=60&descSize=14&animation=fadeIn" width="100%" alt="Ki Das — Developer and Digital Creator" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:15121C,55:B84F32,100:E2962F&text=KI%20DAS&fontColor=F6ECDD&fontSize=68&fontAlignY=38&desc=DEVELOPER%20%E2%80%A2%20DIGITAL%20CREATOR%20%E2%80%A2%20AI%20EXPLORER&descAlignY=60&descSize=14&animation=fadeIn" width="100%" alt="Ki Das — Developer and Digital Creator" />
 
 <p>
-  <a href="https://kidas-portfolio.web.app"><img src="https://img.shields.io/badge/PORTFOLIO-Visit-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=07111F" alt="Portfolio" /></a>
-  <a href="https://github.com/kidasniger?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-Explore-111827?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Projects" /></a>
-  <a href="https://kidas-portfolio.web.app/contact.html"><img src="https://img.shields.io/badge/CONTACT-Let's%20connect-7C3AED?style=for-the-badge&logo=minutemailer&logoColor=FFFFFF" alt="Contact" /></a>
+  <a href="https://kidas-portfolio.web.app"><img src="https://img.shields.io/badge/PORTFOLIO-Visit-E2962F?style=for-the-badge&logo=googlechrome&logoColor=15121C" alt="Portfolio" /></a>
+  <a href="https://github.com/kidasniger?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-Explore-15121C?style=for-the-badge&logo=github&logoColor=F6ECDD" alt="Projects" /></a>
+  <a href="https://kidas-portfolio.web.app/contact.html"><img src="https://img.shields.io/badge/CONTACT-Let's%20connect-B84F32?style=for-the-badge&logo=minutemailer&logoColor=F6ECDD" alt="Contact" /></a>
 </p>
 
 **I turn ideas into digital products.**  
@@ -88,19 +89,19 @@ I choose tools based on the product's needs, with a focus on maintainability, us
 ## `04 / GITHUB ACTIVITY`
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kidasniger&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub statistics for Ki Das" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=kidasniger&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kidasniger&show_icons=true&hide_border=true&bg_color=F6ECDD&title_color=B84F32&text_color=20191A&icon_color=E2962F&ring_color=E2962F" alt="GitHub statistics for Ki Das" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=kidasniger&hide_border=true&background=F6ECDD&ring=E2962F&fire=B84F32&currStreakNum=20191A&currStreakLabel=B84F32&sideNums=20191A&sideLabels=7C7364&dates=7C7364" alt="GitHub contribution streak" />
   <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kidasniger&layout=compact&hide_border=true&theme=transparent" alt="Most used programming languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kidasniger&layout=compact&hide_border=true&bg_color=F6ECDD&title_color=B84F32&text_color=20191A" alt="Most used programming languages" />
 </div>
 
 ## `05 / CONNECT`
 
 <div align="center">
 
-<a href="https://kidas-portfolio.web.app"><img src="https://img.shields.io/badge/Website-kidas--portfolio.web.app-00D9FF?style=flat-square&logo=googlechrome&logoColor=07111F" alt="Website" /></a>
+<a href="https://kidas-portfolio.web.app"><img src="https://img.shields.io/badge/Website-kidas--portfolio.web.app-E2962F?style=flat-square&logo=googlechrome&logoColor=15121C" alt="Website" /></a>
 <a href="https://www.facebook.com/share/1DtXW8VcNW/"><img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" /></a>
-<a href="https://www.tiktok.com/@humbleman2.0"><img src="https://img.shields.io/badge/TikTok-Follow-111111?style=flat-square&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+<a href="https://www.tiktok.com/@humbleman2.0"><img src="https://img.shields.io/badge/TikTok-Follow-15121C?style=flat-square&logo=tiktok&logoColor=F6ECDD" alt="TikTok" /></a>
 
 **Have an idea, collaboration, or interesting problem?**  
 [Get in touch through my portfolio](https://kidas-portfolio.web.app/contact.html).
@@ -109,6 +110,6 @@ I choose tools based on the product's needs, with a focus on maintainability, us
 
 <sub>BUILD · EXPERIMENT · ITERATE · SHIP</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:00D9FF,100:050816" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:E2962F,55:B84F32,100:15121C" width="100%" alt="" />
 
 </div>
